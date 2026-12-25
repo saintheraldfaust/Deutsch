@@ -1,0 +1,49 @@
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --paper: #17191a;
+    --ink: #eeeae4;
+    --muted: #aaa9a3;
+    --line: rgba(235, 232, 224, 0.14);
+    --accent: #a9c9af;
+    --selection-cream: #51472f;
+  }
+
+  body { background: #17191a; color: var(--ink); }
+  .app-shell { background: radial-gradient(ellipse at 50% 28%, rgba(53, 56, 56, .52), transparent 48%), var(--paper); color: var(--ink); }
+  .deck-shell, .flashcard, .card-face, .card-back, .card-back-2, .card-back-3,
+  .deck-menu-popover, .menu-panel, .add-dialog, .confirm-dialog, .offline-voice-dialog,
+  .companion-workspace, .companion-chat, .group-workspace, .articles-summary,
+  .articles-lesson, .articles-focus, .verbs-session-summary, .verbs-results,
+  .sentences-session-summary, .sentences-results, .learn-review, .learn-end {
+    background-color: #242728 !important;
+    color: var(--ink);
+    border-color: rgba(235, 232, 224, .14);
+  }
+  .card-front h2, .card-back-content, .deck-menu-popover button, .deck-menu-popover a { color: var(--ink); }
+  .study-mode-toggle button.selected, .primary-button, .group-create-form .companion-primary-button,
+  .confirm-dialog-actions .confirm-accept { background-color: #eeeae4; color: #252628; }
+  .quiet-button, .secondary-button, .study-mode-toggle button, .study-set-filter,
+  .learn-review-actions .learn-review-cancel, .articles-topics button, .verbs-options button,
+  .sentences-options button, .expression-timeline li { background-color: #323536; color: var(--ink); }
+  input, textarea, select, .menu-select-trigger, .menu-select-popover, .anchored-panel,
+  .popover, .modal, .sentence-builder-units li, .articles-reference {
+    background-color: #242728;
+    color: var(--ink);
+    border-color: rgba(235, 232, 224, .2);
+  }
+  input::placeholder, textarea::placeholder { color: #aaa9a3; opacity: 1; }
+  .app-header, .chat-header, .companion-header, .group-header { background-color: #202324; color: var(--ink); }
+  .companion-list, .groups-panel, .group-card, .message-composer, .chat-composer { background-color: #292c2d; color: var(--ink); }
+  .articles-intro, .articles-setup > p, .articles-statistics, .articles-instruction,
+  .verbs-instruction, .verbs-meaning, .sentences-translation, .sentences-context,
+  .expressions-speaker, .context-choice-translation, .learn-end p { color: #b8b6b0; }
+  .review-reminder summary, .activity-detail, .activity-preview { background-color: #303934; color: #c0d5c4; }
+  .activity-cell.shade-0 { background: #303233; }
+  .activity-cell.shade-1 { background: #35443a; }
+  .activity-cell.shade-2 { background: #46634e; }
+  .activity-cell.shade-3 { background: #63876d; }
+  .activity-cell.shade-4 { background: #83aa8c; }
+  .card-face mark, .articles-card mark, .sentences-card mark { background: #594d31; color: #f2dfad; }
+  .confirm-dialog::backdrop, .offline-voice-dialog::backdrop { background: rgba(0, 0, 0, .68); }
+}

@@ -75,6 +75,12 @@ body {
   .startup-name { animation: none; }
 }
 
+@media (prefers-color-scheme: dark) {
+  .startup-splash { background: #17191a; color: #eeeae4; }
+  .startup-logo { background: #303934; color: #eeeae4; }
+  .startup-name { color: #eeeae4; }
+}
+
 button {
   font: inherit;
 }
